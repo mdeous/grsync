@@ -1,6 +1,6 @@
 module github.com/mdeous/grsync
 
-go 1.25.0
+go 1.27.0
 
 require (
 	github.com/briandowns/spinner v1.23.2
